@@ -1,0 +1,3 @@
+port: 14555
+nbJoueur: 2
+nbJoueurRobot: 5
